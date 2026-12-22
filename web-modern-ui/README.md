@@ -1,36 +1,46 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WeatherNow
 
-## Getting Started
+Aplikasi web untuk melihat informasi cuaca, dibangun dengan Next.js sebagai luaran Praktikum Pemrograman Web (IFRWP5151).
 
-First, run the development server:
+**Live Demo:** https://skycast-id.vercel.app/
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Fitur Utama
+- Pencarian cuaca berdasarkan nama kota dan tombol lokasi saat ini
+- Cuaca saat ini: suhu, kondisi, suhu terasa, kelembapan, kecepatan angin, dan waktu pembaruan
+- Grafik interaktif prakiraan 24 jam beserta peluang hujan
+- Prakiraan 7 hari dengan suhu minimum dan maksimum
+- Pilihan satuan suhu °C atau °F
+- Antarmuka responsif dengan animasi
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Tech Stack
+- **Framework:** Next.js 16.4.6, React 19.3.0, TypeScript
+- **Styling & UI:** Tailwind CSS 4.3.3, shadcn/ui, Lucide React
+- **Animasi:** Motion
+- **Sumber data cuaca:** [Isi nama API]
+- **Deployment:** Vercel
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Instalasi Lokal
+Membutuhkan Node.js versi 20.9 atau lebih baru.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Clone repositori dan masuk ke folder proyek:
+   ```bash
+   git clone https://github.com/USERNAME/NAMA_REPO.git
+   cd NAMA_REPO
+   ```
+2. Instal dependensi:
+   ```bash
+   npm install
+   ```
+3. Jika API cuaca memakai API key, buat berkas `.env.local` berisi variabel yang dipakai di kode.
+4. Jalankan server, lalu buka http://localhost:3000
+   ```bash
+   npm run dev
+   ```
 
-## Learn More
+## Dokumentasi
+- [Laporan Pengujian](TESTING.md)
+- [Panduan Pengguna](docs/USER_MANUAL.md)
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Batasan Sistem
+- Membutuhkan koneksi internet untuk mengambil data cuaca.
+- Ketersediaan data bergantung pada penyedia API.
