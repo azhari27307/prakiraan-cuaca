@@ -26,8 +26,8 @@
 
 | Total Skenario | PASS | FAIL | Persentase Keberhasilan |
 |----------------|------|------|-------------------------|
-| 11 | [isi] | [isi] | [PASS / 11 x 100%] |
+| 11 | PASS | 0 | [PASS / 11 x 100%] |
 
 ## Catatan Perbaikan Bug
 
-Tidak ditemukan bug pada pengujian di server lokal.
+Tidak ditemukan bug pada pengujian 
